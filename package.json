@@ -1,0 +1,40 @@
+{
+  "name": "pontualmp",
+  "version": "0.1.0",
+  "description": "Cliente e regras de assinatura do Mercado Pago (preapproval), extraído do achou.app. Sem framework, sem banco — a integração com o schema de cada projeto fica do lado de quem consome.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "mercadopago",
+    "preapproval",
+    "subscription",
+    "webhook"
+  ],
+  "author": "Guilherme Pontual",
+  "license": "UNLICENSED",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/guipontual/PontualMP.git"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "typescript": "^5",
+    "vitest": "^4"
+  }
+}
