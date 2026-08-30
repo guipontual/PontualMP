@@ -142,4 +142,4 @@ npm run build
 
 ## Licença
 
-Uso interno (Guilherme Pontual). Sem licença de redistribuição definida.
+MIT — veja [LICENSE](LICENSE).
